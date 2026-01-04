@@ -1,0 +1,7 @@
+user enters a number 
+when user clicks operator save the number, clear display and enter that operator's function 
+if user clicks equal 
+    display result and exit function
+else if user clicks operator
+    display result and enter operator's function
+if error occurs display "ERR"
