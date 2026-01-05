@@ -86,3 +86,13 @@ function division() {
     result = Number(firstValue) / Number(secondValue)
     display.innerText = result
 }
+
+// Change the sign of the display
+document.getElementById("sign").addEventListener("click", () => {
+    display.innerText = Number(display.innerText) * -1
+})
+
+// Deletes the last input 
+document.getElementById("delete").addEventListener("click", () => {
+    display.innerText = display.innerText.slice(0, -1)
+})
