@@ -45,20 +45,44 @@ function calc() {
         addition()
     }
     else if (display.innerText.includes("-")) {
-        
+        subtraction()
     }
     else if (display.innerText.includes("*")) {
-        
+        multiplication()
     }
     else if (display.innerText.includes("/")) {
-        
+        division()
     }
 }
 
 function addition() {
     formattedDisplay = display.innerText.split("+")
-        firstValue = formattedDisplay[0]
-        secondValue = formattedDisplay[1]
-        result = Number(firstValue) + Number(secondValue)
-        display.innerText = result
+    firstValue = formattedDisplay[0]
+    secondValue = formattedDisplay[1]
+    result = Number(firstValue) + Number(secondValue)
+    display.innerText = result
+}
+
+function subtraction() {
+    formattedDisplay = display.innerText.split("-")
+    firstValue = formattedDisplay[0]
+    secondValue = formattedDisplay[1]
+    result = Number(firstValue) - Number(secondValue)
+    display.innerText = result
+}
+
+function multiplication() {
+    formattedDisplay = display.innerText.split("*")
+    firstValue = formattedDisplay[0]
+    secondValue = formattedDisplay[1]
+    result = Number(firstValue) * Number(secondValue)
+    display.innerText = result
+}
+
+function division() {
+    formattedDisplay = display.innerText.split("/")
+    firstValue = formattedDisplay[0]
+    secondValue = formattedDisplay[1]
+    result = Number(firstValue) / Number(secondValue)
+    display.innerText = result
 }
