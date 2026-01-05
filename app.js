@@ -1,0 +1,64 @@
+let display = document.getElementById("display")
+let addBtn = document.getElementById("add")
+let equalBtn = document.getElementById("equal")
+let firstValue
+let secondValue
+let result
+let formattedDisplay
+let calculate = false
+
+// Display numbers on screen
+document.querySelectorAll(".operand").forEach((element) => {
+    element.addEventListener("click", () => {
+        display.innerText = display.innerText + element.innerText
+    })
+})
+
+// Clear display
+document.getElementById("clear").addEventListener("click", () => {
+    display.innerText = ""
+    firstValue = undefined
+    secondValue = undefined
+    result = undefined
+    calculate = false
+})
+
+// Display operators and make them calculate the result
+document.querySelectorAll(".operator").forEach((element) => {
+    element.addEventListener("click", () => {
+        if (!calculate) {
+            display.innerText = display.innerText + element.innerText
+            calculate = true
+        }
+        else if (calculate) {
+            calc()
+            display.innerText = display.innerText + element.innerText
+        }
+    })
+})
+
+// Calculate the result 
+equalBtn.addEventListener("click", calc)
+
+function calc() {
+    if (display.innerText.includes("+")) {
+        addition()
+    }
+    else if (display.innerText.includes("-")) {
+        
+    }
+    else if (display.innerText.includes("*")) {
+        
+    }
+    else if (display.innerText.includes("/")) {
+        
+    }
+}
+
+function addition() {
+    formattedDisplay = display.innerText.split("+")
+        firstValue = formattedDisplay[0]
+        secondValue = formattedDisplay[1]
+        result = Number(firstValue) + Number(secondValue)
+        display.innerText = result
+}

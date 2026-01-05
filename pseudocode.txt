@@ -1,3 +1,5 @@
+prototype #1:
+
 user enters a number 
 when user clicks operator save the number, clear display and enter that operator's function 
 if user clicks equal 
@@ -5,3 +7,9 @@ if user clicks equal
 else if user clicks operator
     display result and enter operator's function
 if error occurs display "ERR"
+
+prototype #2:
+user enters an expression (example: 54+81, 84-64)
+clicking "equal" will split it into 2 elements within an array and performs the correct operation on it 
+clicking any other operator will run the "equal" function and add said operator to the display 
+
