@@ -1,13 +1,23 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
+:root {
+    --dark-purple: #331940;
+    --imperial: #5E366A;
+    --caribbean-green: #0CCA98;
+}
+
 html {
-    font-family: 'Roboto', Verdana, Geneva, Tahoma, sans-serif
+    font-family: 'Roboto', Verdana, Geneva, Tahoma, sans-serif;
+    height: 100%;
 }
 
 body {
     display: flex;
     justify-content: center;
     align-items: center;
+    background-image: linear-gradient(45deg, #B06AB3, #4568DC);
+    min-height: 100%;
+    overflow: hidden;
 }
 
 .calculator {
@@ -15,7 +25,10 @@ body {
     align-items: center;
     flex-direction: column;
     border: 5px solid black;
-    margin-top: 100px;
+    border-radius: 20px;
+    background-color: var();
+    margin-bottom: 100px;
+    background-image: linear-gradient(45deg, #0B132B88, #394B84aa)
 }
 
 #display {
@@ -23,6 +36,8 @@ body {
     justify-content: flex-end;
     align-items: center;
     border: 4px solid black;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
     width: 86%;
     height: 45px;
     margin-top: 30px;
@@ -45,4 +60,27 @@ body {
 
 button {
     font-size: 30px;
+    border-radius: 10px;
+    border: 3px solid black;
+    background-color: transparent;
+}
+
+.side {
+    background-image: linear-gradient(45deg, #6A11CB33, #2575FC55)
+}
+
+.operand {
+    background-image: linear-gradient(45deg, #F9C8D366, #F056BF66)
+}
+
+button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.side:active {
+    background-image: linear-gradient(45deg, #6A11CB99, #2575FC99)
+}
+
+.operand:active {
+    background-image: linear-gradient(45deg, #F9C8D399, #F056BF99)
 }
